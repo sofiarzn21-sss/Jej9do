@@ -990,3 +990,9 @@ body {
 #header::before {
   background: none !important;
 }
+
+
+/* Thicker outline for contact icon buttons */
+.contact-button {
+  border-width: 3px !important;
+}
