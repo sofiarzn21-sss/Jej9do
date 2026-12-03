@@ -159,9 +159,9 @@ h1, h2, h3, h4, h5, h6, .wordmark, .footer-wordmark { font-family: 'Manrope', sa
 .section-head .section-note { font-size: .72em; line-height: 1.55; max-width: 25em; }
 .section-head .section-note p { margin: 0 0 .45em; }
 
-/* Site-wide Helvetica Regular typography */
+/* Kumbh Sans applied to every text element site-wide */
 html, body, body :not(i):not([class*="fa-"]) {
-  font-family: Helvetica, Arial, sans-serif !important;
+  font-family: 'Kumbh Sans', sans-serif !important;
 }
 
 
