@@ -1,40 +1,34 @@
-/* Soft reveal when navigating between portfolio sections */
+/* Reveal portfolio content gently as it enters the viewport while scrolling */
 (function () {
   'use strict';
 
-  var links = document.querySelectorAll('.site-nav a[href^="#"]');
   var reduceMotion = window.matchMedia &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var pendingTarget = null;
-  var fallbackTimer = null;
 
-  if (reduceMotion || !links.length) return;
+  if (reduceMotion || !('IntersectionObserver' in window)) return;
 
-  function revealTarget() {
-    if (!pendingTarget) return;
+  var items = document.querySelectorAll(
+    '#work .project-topline, #work .video-grid .work-item, #work .portfolio-note, #contact > *'
+  );
 
-    window.clearTimeout(fallbackTimer);
-    pendingTarget.classList.remove('section-navigation-reveal');
+  if (!items.length) return;
 
-    /* Restart the animation even when the same section is visited again. */
-    void pendingTarget.offsetWidth;
-    pendingTarget.classList.add('section-navigation-reveal');
-    pendingTarget = null;
-  }
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
 
-  links.forEach(function (link) {
-    link.addEventListener('click', function () {
-      var href = link.getAttribute('href');
-      var target = href ? document.querySelector(href) : null;
-      if (!target) return;
-
-      pendingTarget = target;
-      window.clearTimeout(fallbackTimer);
-
-      /* Fallback for browsers that do not emit the scrollend event. */
-      fallbackTimer = window.setTimeout(revealTarget, 950);
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target);
     });
+  }, {
+    root: null,
+    rootMargin: '0px 0px -8% 0px',
+    threshold: 0.08
   });
 
-  document.addEventListener('scrollend', revealTarget);
+  items.forEach(function (item, index) {
+    item.classList.add('scroll-reveal-item');
+    item.style.transitionDelay = Math.min(index * 0.055, 0.28) + 's';
+    observer.observe(item);
+  });
 })();
