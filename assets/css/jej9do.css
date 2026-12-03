@@ -996,3 +996,9 @@ body {
 .contact-button {
   border-width: 3px !important;
 }
+
+
+/* Blue fill for contact icon buttons */
+.contact-button {
+  background: #527BB7 !important;
+}
