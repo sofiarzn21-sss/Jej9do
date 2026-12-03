@@ -937,3 +937,9 @@ h1, h2, h3, h4, h5, h6,
 .wordmark, .footer-wordmark {
   font-family: 'Kumbh Sans', sans-serif !important;
 }
+
+
+/* Bold main navigation links */
+.site-nav a {
+  font-weight: 700 !important;
+}
