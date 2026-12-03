@@ -36,5 +36,5 @@
     });
   });
 
-  window.addEventListener('scrollend', revealTarget);
+  document.addEventListener('scrollend', revealTarget);
 })();
