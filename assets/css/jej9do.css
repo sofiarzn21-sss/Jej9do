@@ -927,3 +927,13 @@ body.is-preload #footer {
     transition: none !important;
   }
 }
+
+
+/* Kumbh Sans — portfolio-wide typography */
+body, input, select, textarea, button {
+  font-family: 'Kumbh Sans', sans-serif !important;
+}
+h1, h2, h3, h4, h5, h6,
+.wordmark, .footer-wordmark {
+  font-family: 'Kumbh Sans', sans-serif !important;
+}
