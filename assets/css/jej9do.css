@@ -943,3 +943,37 @@ h1, h2, h3, h4, h5, h6,
 .site-nav a {
   font-weight: 800 !important;
 }
+
+
+/* Fade the destination section in after navigation scroll completes */
+@keyframes portfolioSectionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.section-navigation-reveal {
+  animation: portfolioSectionReveal .95s cubic-bezier(.22, .61, .36, 1) both;
+}
+.section-navigation-reveal .work-item {
+  animation: portfolioSectionReveal .8s cubic-bezier(.22, .61, .36, 1) both;
+}
+.section-navigation-reveal .work-item:nth-child(1) { animation-delay: .04s; }
+.section-navigation-reveal .work-item:nth-child(2) { animation-delay: .09s; }
+.section-navigation-reveal .work-item:nth-child(3) { animation-delay: .14s; }
+.section-navigation-reveal .work-item:nth-child(4) { animation-delay: .19s; }
+.section-navigation-reveal .work-item:nth-child(5) { animation-delay: .24s; }
+.section-navigation-reveal .work-item:nth-child(6) { animation-delay: .29s; }
+.section-navigation-reveal .work-item:nth-child(7) { animation-delay: .34s; }
+.section-navigation-reveal .work-item:nth-child(8) { animation-delay: .39s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .section-navigation-reveal,
+  .section-navigation-reveal .work-item {
+    animation: none !important;
+  }
+}
