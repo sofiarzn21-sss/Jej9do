@@ -900,3 +900,30 @@ html, body, body :not(i):not([class*="fa-"]) {
     aspect-ratio: 16 / 9 !important;
   }
 }
+
+
+/* Gentle white-to-content reveal on initial page load */
+#header,
+#main,
+#footer {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 1.2s cubic-bezier(.22, .61, .36, 1),
+    transform 1.2s cubic-bezier(.22, .61, .36, 1) !important;
+}
+body.is-preload #header,
+body.is-preload #main,
+body.is-preload #footer {
+  opacity: 0;
+  transform: translateY(8px);
+}
+@media (prefers-reduced-motion: reduce) {
+  #header,
+  #main,
+  #footer {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
