@@ -969,3 +969,24 @@ h1, h2, h3, h4, h5, h6,
     will-change: auto;
   }
 }
+
+
+/* Site-wide pale blue-grey background */
+:root {
+  --paper: #E2E9F3;
+}
+html,
+body {
+  background: #E2E9F3 !important;
+}
+#header,
+#main,
+#main > section,
+#footer {
+  background: #E2E9F3 !important;
+  background-image: none !important;
+}
+#main::before,
+#header::before {
+  background: none !important;
+}
