@@ -973,17 +973,17 @@ h1, h2, h3, h4, h5, h6,
 
 /* Site-wide pale blue-grey background */
 :root {
-  --paper: #E2E9F3;
+  --paper: #D4DEED;
 }
 html,
 body {
-  background: #E2E9F3 !important;
+  background: #D4DEED !important;
 }
 #header,
 #main,
 #main > section,
 #footer {
-  background: #E2E9F3 !important;
+  background: #D4DEED !important;
   background-image: none !important;
 }
 #main::before,
