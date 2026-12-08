@@ -1027,3 +1027,25 @@ body {
     overflow-wrap: break-word;
   }
 }
+
+
+/* Slightly smaller intro copy and a more prominent wordmark */
+.intro-copy {
+  font-size: .98em !important;
+}
+#header .wordmark {
+  font-size: 3.5em !important;
+}
+@media screen and (min-width: 737px) and (max-width: 980px) {
+  #header .wordmark {
+    font-size: 3em !important;
+  }
+}
+@media screen and (max-width: 736px) {
+  .intro-copy {
+    font-size: .9em !important;
+  }
+  #header .wordmark {
+    font-size: 2.8em !important;
+  }
+}
