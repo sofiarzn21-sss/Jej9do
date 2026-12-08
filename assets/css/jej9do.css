@@ -1002,3 +1002,28 @@ body {
 .contact-button {
   background: #527BB7 !important;
 }
+
+
+/* Oversized uppercase portfolio statement */
+.intro h1 {
+  font-size: clamp(4.2rem, 6vw, 6.8rem) !important;
+  line-height: .96 !important;
+  font-weight: 800 !important;
+  letter-spacing: -.065em !important;
+  text-transform: uppercase !important;
+  max-width: 100%;
+  text-wrap: balance;
+}
+@media screen and (min-width: 737px) and (max-width: 980px) {
+  .intro h1 {
+    font-size: clamp(4rem, 7.2vw, 5.6rem) !important;
+  }
+}
+@media screen and (max-width: 736px) {
+  .intro h1 {
+    font-size: clamp(2.45rem, 9.5vw, 3.3rem) !important;
+    line-height: .99 !important;
+    letter-spacing: -.06em !important;
+    overflow-wrap: break-word;
+  }
+}
