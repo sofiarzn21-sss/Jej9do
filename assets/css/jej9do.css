@@ -17,6 +17,7 @@ h1, h2, h3, h4, h5, h6, .wordmark, .footer-wordmark { font-family: 'Manrope', sa
 #header .wordmark { font-size: 2.25em; font-weight: 800; line-height: 1; text-decoration: none; border: 0; color: var(--navy); }
 #header .wordmark span, .footer-wordmark span { color: #0F2854; }
 #header .tagline { margin: 2em 0 1em; color: var(--muted); font-size: 1em; line-height: 1.7; }
+#header .tagline { font-family: 'Kumbh Sans', sans-serif !important; }
 #header .header-footnote { margin-top: 3em; font-size: .65em; letter-spacing: .16em; color: #0F2854; }
 .site-nav { display: flex; flex-direction: column; gap: .8em; margin-top: 1.6em; }
 .site-nav a { border: 0; color: var(--navy); font-size: .78em; letter-spacing: .12em; text-transform: uppercase; }
